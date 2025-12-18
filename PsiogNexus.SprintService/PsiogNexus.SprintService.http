@@ -1,0 +1,6 @@
+@PsiogNexus.SprintService_HostAddress = http://localhost:5233
+
+GET {{PsiogNexus.SprintService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

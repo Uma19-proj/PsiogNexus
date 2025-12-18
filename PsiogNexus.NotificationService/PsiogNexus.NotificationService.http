@@ -1,0 +1,6 @@
+@PsiogNexus.NotificationService_HostAddress = http://localhost:5221
+
+GET {{PsiogNexus.NotificationService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

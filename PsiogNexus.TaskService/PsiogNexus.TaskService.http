@@ -1,0 +1,6 @@
+@PsiogNexus.TaskService_HostAddress = http://localhost:5125
+
+GET {{PsiogNexus.TaskService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
